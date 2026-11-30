@@ -4,6 +4,16 @@ A static, client-side tool for `achievements-steam.dat`: edit achievements, move
 Steam account, or recover the SteamID64 it belongs to. There is no backend. The production build
 sets a Content Security Policy with `connect-src 'none'`, so the page cannot send data anywhere.
 
+## Important: Steam must match the file
+
+Steam checks `achievements-steam.dat` against the achievements on your Steam account. Achievements
+appear unlocked everywhere only when the two match. To fully transfer your achievements, you must
+also manually unlock every achievement from your .dat file on Steam using
+[Steam Achievement Manager (SAM)](https://github.com/gibbed/SteamAchievementManager). Steam must be
+running and signed in. This project is not affiliated with SAM or its developer.
+
+## Development
+
 The app is for desktop computers. Phones and tablets get a screen asking them to use a desktop
 instead ([`src/lib/device.ts`](src/lib/device.ts)).
 

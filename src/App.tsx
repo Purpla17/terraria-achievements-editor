@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { EditorTab } from './components/EditorTab.tsx';
 import { RecoveryTab } from './components/RecoveryTab.tsx';
+import { SteamSyncNotice } from './components/SteamSyncNotice.tsx';
 import { TransferTab } from './components/TransferTab.tsx';
 import type { Handoff } from './components/types.ts';
 import type { LoadedFile } from './lib/files.ts';
@@ -45,7 +46,10 @@ export function App() {
         Made for Terraria 1.4.5.8, the latest version as of October 1, 2026.
       </p>
       <div className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4">
-        <header className="pt-3 pb-6">
+        <div className="mt-3">
+          <SteamSyncNotice />
+        </div>
+        <header className="pt-4 pb-6">
           <h1 className="text-2xl font-extrabold tracking-wide text-gold sm:text-3xl">Terraria Achievement Manager</h1>
           <p className="mt-1 text-sm text-muted">
             Edit, transfer and recover <span className="font-mono">achievements-steam.dat</span>.{' '}
