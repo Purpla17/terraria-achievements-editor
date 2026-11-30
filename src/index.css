@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+/* Slate panels with earthy accents: night sky, dirt, grass and gold. */
+@theme {
+  --color-night: #12151f;
+  --color-panel: #1c2233;
+  --color-panel-2: #252d43;
+  --color-edge: #3a4566;
+  --color-ink: #e8e6df;
+  --color-muted: #9aa3bb;
+  --color-gold: #f2c14e;
+  --color-gold-deep: #b8862b;
+  --color-grass: #6cbf5a;
+  --color-dirt: #8a6242;
+  --color-lava: #e8694a;
+  --color-sky: #6fb3e0;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply min-h-screen bg-night text-ink antialiased;
+    background-image: radial-gradient(ellipse at top, #24304d 0%, transparent 60%);
+    background-repeat: no-repeat;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold;
+  }
+
+  button:not(:disabled),
+  summary,
+  [type="checkbox"]:not(:disabled) {
+    cursor: pointer;
+  }
+}

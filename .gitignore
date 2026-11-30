@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.log
+
+# Real save files are personal data and must never be committed or published.
+*.dat
+*.dat.bak
+# The one exception: the blank save the site offers (checked by tests/blank.test.ts).
+!src/assets/blank-achievements.dat
